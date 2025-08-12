@@ -1,0 +1,192 @@
+@import url("https://p.typekit.net/p.css?s=1&k=fqq5yao&ht=tk&f=41829.41831.41832.41835.41837.41838.41839&a=2793307&app=typekit&e=css");
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolRgBold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolRgBold.otf') format('opentype');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolRgItalic.otf') format('opentype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolRgRegular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolSbItalic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolSbRegular.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolXbItalic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'SweaterSchool';
+  src: url('./sweater-school-2/SweaterSchoolXbRegular.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+/* Example usage */
+body {
+  font-family: 'study', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'study', sans-serif !important;
+}
+
+.text-h1, .text-h2, .text-h3, .text-h4, .text-h5, .text-h6 {
+  font-family: 'study', sans-serif !important;
+}
+
+/* * {
+  font-family: 'SweaterSchool', sans-serif !important;
+} */
+
+/* I added this just to give content a maximum width so it doesn't appear stretched out on larger screens. */
+.content-container {
+    max-width: var(--max-container-width);
+    /* Auto left and right margins makes sure the content centered on the page once the max width is exceeded */
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* Padding won't be added when the page size is less than the max width */
+.content-container-no-padding-added {
+    max-width: var(--max-container-width);
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  /* 1260px + 24px = 1284px */
+  @media (max-width: 1284px) {
+    /* Adds left-right padding to content containers so content isn't right up against the edge of the screen on smaller screens */
+    .content-container {
+      margin-right: 0;
+      margin-left: 0;
+      padding: 0 15px;
+    }
+
+    /* Keeps 0 padding even on smaller screens so content will stay right up against the edge of the screen on smaller screens */
+    .content-container-no-padding-added {
+      margin-right: 0;
+      margin-left: 0;
+      padding: 0;
+    }
+  }
+
+.text-md-h4, .text-md-h5 {
+  font-family: 'study', sans-serif !important;
+}
+
+.text-sm-h5 {
+  font-family: 'study', sans-serif !important;
+}
+.text-xs-h9,
+.text-sm-h8,
+.text-md-h7, .text-lg-h6, .text-xl-h5 {
+  font-family: 'study', sans-serif !important;
+}
+
+:root {
+    --primary-purple: #b292d3;
+    --primary-color: var(--primary-purple);
+
+    --max-container-width: 1260px;
+    --half-container-width: calc(var(--max-container-width) / 2);
+
+}
+
+
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * study:
+ *   - http://typekit.com/eulas/00000000000000007735b6de
+ *   - http://typekit.com/eulas/00000000000000007735b6e8
+ *   - http://typekit.com/eulas/00000000000000007735b6eb
+ *   - http://typekit.com/eulas/00000000000000007735b6ef
+ *   - http://typekit.com/eulas/00000000000000007735b6f0
+ *   - http://typekit.com/eulas/00000000000000007735b6f1
+ *   - http://typekit.com/eulas/00000000000000007735b6f2
+ *
+ * © 2009-2024 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2024-10-14 17:52:07 UTC"}*/
+
+@font-face {
+font-family:"study";
+src:url("https://use.typekit.net/af/6139b6/00000000000000007735b6de/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff2"),url("https://use.typekit.net/af/6139b6/00000000000000007735b6de/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff"),url("https://use.typekit.net/af/6139b6/00000000000000007735b6de/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"study";
+src:url("https://use.typekit.net/af/616051/00000000000000007735b6e8/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff2"),url("https://use.typekit.net/af/616051/00000000000000007735b6e8/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("woff"),url("https://use.typekit.net/af/616051/00000000000000007735b6e8/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"study";
+src:url("https://use.typekit.net/af/fee302/00000000000000007735b6eb/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff2"),url("https://use.typekit.net/af/fee302/00000000000000007735b6eb/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("woff"),url("https://use.typekit.net/af/fee302/00000000000000007735b6eb/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"study";
+src:url("https://use.typekit.net/af/f39a76/00000000000000007735b6ef/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3") format("woff2"),url("https://use.typekit.net/af/f39a76/00000000000000007735b6ef/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3") format("woff"),url("https://use.typekit.net/af/f39a76/00000000000000007735b6ef/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:600;font-stretch:normal;
+}
+
+@font-face {
+font-family:"study";
+src:url("https://use.typekit.net/af/20c089/00000000000000007735b6f0/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff2"),url("https://use.typekit.net/af/20c089/00000000000000007735b6f0/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("woff"),url("https://use.typekit.net/af/20c089/00000000000000007735b6f0/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"study";
+src:url("https://use.typekit.net/af/087521/00000000000000007735b6f1/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff2"),url("https://use.typekit.net/af/087521/00000000000000007735b6f1/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("woff"),url("https://use.typekit.net/af/087521/00000000000000007735b6f1/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"study";
+src:url("https://use.typekit.net/af/e104ea/00000000000000007735b6f2/30/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3") format("woff2"),url("https://use.typekit.net/af/e104ea/00000000000000007735b6f2/30/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3") format("woff"),url("https://use.typekit.net/af/e104ea/00000000000000007735b6f2/30/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n8&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:800;font-stretch:normal;
+}
+
+.tk-study { font-family: "study",serif; }
